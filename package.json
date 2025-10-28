@@ -1,0 +1,33 @@
+{
+  "name": "stage-two-backend-task",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Elochukwu3/Stage-Two-Backend-Task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "description": "Backend Task for Country Currency & Exchange API",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-async-handler": "^1.2.0",
+    "http-status-codes": "^2.3.0",
+    "jimp": "^0.22.10",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.15.3",
+    "typeorm": "^0.3.27"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
